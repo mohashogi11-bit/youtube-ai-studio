@@ -1,0 +1,4 @@
+id,title,language,type,status,priority,source_url,script_path,render_path,youtube_status
+001,هل يستطيع وكيل الذكاء الاصطناعي صناعة فيديو كامل؟,ar,short,template,high,https://openai.com/index/introducing-dots/,,,not_started
+002,كيف تبني خط إنتاج فيديو باستخدام الذكاء الاصطناعي؟,ar,long,idea,high,,,,not_started
+003,أخطاء القنوات التي تعتمد على الذكاء الاصطناعي,ar,short,idea,medium,https://support.google.com/youtube/answer/1311392?hl=ar,,,not_started

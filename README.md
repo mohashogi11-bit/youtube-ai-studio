@@ -1,54 +1,36 @@
-# Remotion video
+# YouTube AI Studio
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+استوديو إنتاج فيديوهات YouTube عربية باستخدام Remotion وFFmpeg، مع تصميم حركي قابل لإعادة الاستخدام بدلاً من عروض الصور الثابتة.
 
-Welcome to your Remotion project!
+## التشغيل
 
-## Commands
-
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
-```
-
-**Start Preview**
-
-```console
+```bash
+npm install
 npm run dev
 ```
 
-**Render video**
+ثم افتح Remotion Studio واختر Composition باسم `AIWorkflowShort`.
 
-```console
-npx remotion render
+## الفحص والبناء
+
+```bash
+npm run lint
+npm run build
 ```
 
-**Upgrade Remotion**
+## الملفات الأساسية
 
-```console
-npx remotion upgrade
-```
+- `AGENTS.md`: قواعد العمل والإنتاج.
+- `brand.md`: الهوية البصرية والصوتية.
+- `content_queue.csv`: بنك الأفكار وحالات الإنتاج.
+- `src/Composition.tsx`: قالب الحركة التجريبي.
 
-## Docs
+## الأمان
 
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
+لا تضع مفاتيح YouTube OAuth أو API keys أو ملفات `client_secret.json` داخل GitHub. ضعها محلياً في `secrets/`، وهي مستبعدة من Git عبر `.gitignore`.
 
-## Help
+## المصادر
 
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+- [Remotion](https://github.com/remotion-dev/remotion)
+- [Remotion documentation](https://www.remotion.dev/docs)
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg)

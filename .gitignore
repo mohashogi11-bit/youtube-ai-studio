@@ -2,6 +2,15 @@ node_modules
 dist
 .DS_Store
 .env
+.env.*
+secrets/
+*.pem
+*.key
+client_secret*.json
+token*.json
 
-# Ignore the output video from Git but not videos you import into src/.
+# Ignore generated renders while keeping imported media under src/.
 out
+renders/
+
+build

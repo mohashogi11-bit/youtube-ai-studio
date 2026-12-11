@@ -1,7 +1,7 @@
 {
-  "name": "remotion-template",
+  "name": "youtube-ai-studio",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "Arabic YouTube video production studio powered by Remotion",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
